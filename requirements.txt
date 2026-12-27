@@ -1,0 +1,9 @@
+# Target environment for the original scripts: CPython 3.10 on Linux x86_64.
+# The experiment driver relies on DataFrame.append (pandas < 2).
+numpy==1.23.5
+pandas==1.5.3
+scipy==1.10.1
+scikit-learn==1.2.2
+pygmo==2.19.5
+matplotlib==3.7.5
+seaborn==0.12.2
